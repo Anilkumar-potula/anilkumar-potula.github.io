@@ -393,12 +393,14 @@
           <div class="card-content">
             <span class="card-title teal-text">LifeLog: journal, planner &amp; habit tracker</span>
             <p>
-              A private, offline-first personal organiser in a single web page. It combines a photo journal with a calendar
-              timeline, an Outlook-style planner with repeating events and birthdays, a task timeline, and a habit tracker
-              with goals, streaks and a yearly heatmap. Everything is stored in the browser, with zip backup and restore.
+              A private personal organiser in a single web page. It combines a habit tracker with goals, streaks and a yearly
+              heatmap, an Outlook-style planner with repeating events and birthdays, a photo journal with a calendar timeline,
+              and a task timeline. Data is saved to a SQLite database through a small local server, or kept in the browser
+              when the page runs on its own, with zip backup and restore either way.
             </p>
             <p class="grey-text text-darken-1">
-              Plain HTML, CSS and JavaScript with no build step or server. Built with Claude Code.
+              Plain HTML, CSS and JavaScript with no build step, plus an optional Python (FastAPI) backend. The online demo
+              stores data in your browser. Built with Claude Code.
             </p>
           </div>
           <div class="card-action">
